@@ -1,4 +1,4 @@
-var router = require('express').Router()
+const router = require("express").Router()
 
 const roomController    = require("./controllers/room.controller");
 const gameController    = require("./controllers/game.controller");
